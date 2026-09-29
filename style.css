@@ -909,6 +909,7 @@ blockquote {
   padding: 15px 17px;
   border: 1px solid rgba(189,133,41,.6);
   border-left: 4px solid var(--burgundy);
+  border-radius: 4px;
   background: var(--cream);
   box-shadow: 0 8px 22px rgba(62,27,15,.08);
   text-align: left;
@@ -918,6 +919,7 @@ blockquote {
   color: var(--burgundy);
   font-family: var(--serif);
   font-size: 1.02rem;
+  font-weight: 700;
   line-height: 1.2;
 }
 .zelle-payment-help p {
@@ -926,7 +928,31 @@ blockquote {
   font-size: .78rem;
   line-height: 1.55;
 }
-.zelle-payment-help p + p { margin-top: 7px; color: var(--green); font-weight: 600; }
+.zelle-payment-help ol {
+  margin: 0;
+  padding-left: 1.35rem;
+  color: var(--muted);
+  font-size: .78rem;
+  line-height: 1.55;
+}
+.zelle-payment-help li { padding-left: .15rem; }
+.zelle-payment-help li + li { margin-top: 4px; }
+.zelle-payment-email {
+  padding: .06em .25em;
+  border-radius: 2px;
+  background: rgba(227,189,104,.24);
+  box-decoration-break: clone;
+  color: var(--burgundy);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+}
+.zelle-payment-help .zelle-payment-warning {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(189,133,41,.4);
+}
+.zelle-payment-help .zelle-payment-warning strong { color: var(--burgundy); }
 .contribution-note {
   max-width: 680px;
   margin-bottom: 0;
