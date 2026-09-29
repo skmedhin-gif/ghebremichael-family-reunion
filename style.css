@@ -880,11 +880,11 @@ blockquote {
   text-transform: uppercase;
 }
 .zelle-email-row { display: flex; align-items: center; gap: 15px; }
-.zelle-email-row a {
+.zelle-email-address {
+  min-width: 0;
   color: var(--burgundy);
   font-weight: 700;
   overflow-wrap: anywhere;
-  text-underline-offset: 4px;
 }
 .copy-email-button {
   flex: 0 0 auto;
@@ -903,6 +903,30 @@ blockquote {
   color: var(--white);
 }
 .copy-status { display: block; min-height: 1.2em; margin-top: 5px; color: var(--green); font-size: .72rem; }
+.zelle-payment-help {
+  max-width: 720px;
+  margin: 0 0 22px;
+  padding: 15px 17px;
+  border: 1px solid rgba(189,133,41,.6);
+  border-left: 4px solid var(--burgundy);
+  background: var(--cream);
+  box-shadow: 0 8px 22px rgba(62,27,15,.08);
+  text-align: left;
+}
+.zelle-payment-help h4 {
+  margin: 0 0 7px;
+  color: var(--burgundy);
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  line-height: 1.2;
+}
+.zelle-payment-help p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .78rem;
+  line-height: 1.55;
+}
+.zelle-payment-help p + p { margin-top: 7px; color: var(--green); font-weight: 600; }
 .contribution-note {
   max-width: 680px;
   margin-bottom: 0;
@@ -1114,7 +1138,7 @@ footer p { margin: 0; }
   .zelle-email-block { margin: 18px 0; padding: 17px 15px; }
   .contribution-rates { grid-template-columns: 1fr; }
   .zelle-email-row { align-items: stretch; flex-direction: column; }
-  .zelle-email-row a { font-size: .82rem; line-height: 1.45; }
+  .zelle-email-address { font-size: .82rem; line-height: 1.45; }
   .copy-email-button { min-height: 44px; align-self: center; padding-inline: 18px; }
   .contribution-note { padding-left: 12px; text-align: left; }
   .qr-card { width: min(100%, 285px); padding: 17px; }
