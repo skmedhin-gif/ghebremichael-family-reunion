@@ -72,50 +72,6 @@ document.addEventListener("click", (event) => {
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const revealItems = document.querySelectorAll(".reveal");
 
-const copyEmailButton = document.querySelector(".copy-email-button");
-const contributionRateCards = document.querySelectorAll(".contribution-rate-card");
-
-if (copyEmailButton && contributionRateCards.length) {
-  const email = copyEmailButton.dataset.copyEmail;
-  const status = copyEmailButton.closest(".zelle-email-block").querySelector(".copy-status");
-  let cardStatusTimeout;
-
-  contributionRateCards.forEach((card) => {
-    card.addEventListener("click", () => {
-      if (!navigator.clipboard?.writeText) return;
-
-      navigator.clipboard.writeText(email).then(() => {
-        window.clearTimeout(cardStatusTimeout);
-        status.textContent = "Zelle email copied — open your banking app to complete payment.";
-        cardStatusTimeout = window.setTimeout(() => {
-          status.textContent = "";
-        }, 3500);
-      }).catch(() => {
-        // The card's native anchor still scrolls to the Zelle payment details.
-      });
-    });
-  });
-}
-
-if (copyEmailButton) {
-  copyEmailButton.addEventListener("click", async () => {
-    const email = copyEmailButton.dataset.copyEmail;
-    const status = copyEmailButton.closest(".zelle-email-block").querySelector(".copy-status");
-
-    try {
-      await navigator.clipboard.writeText(email);
-      copyEmailButton.textContent = "Copied";
-      status.textContent = "Email copied to clipboard.";
-      window.setTimeout(() => {
-        copyEmailButton.textContent = "Copy email";
-        status.textContent = "";
-      }, 2500);
-    } catch {
-      status.textContent = "Select the email address above to copy it.";
-    }
-  });
-}
-
 if (reducedMotion || !("IntersectionObserver" in window)) {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 } else {

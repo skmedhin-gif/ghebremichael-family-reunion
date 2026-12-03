@@ -777,216 +777,44 @@ blockquote {
   background: var(--cream);
   color: var(--burgundy);
 }
-.contributions-section {
-  padding: 80px 0;
+.feedback-section {
+  padding: 95px 0;
   background:
-    radial-gradient(circle at 8% 15%, rgba(189,133,41,.1), transparent 24%),
-    var(--cream-deep);
+    radial-gradient(circle at 50% 0, rgba(189,133,41,.1), transparent 38%),
+    var(--cream);
 }
-.contributions-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr);
-  align-items: center;
-  gap: clamp(42px, 6vw, 78px);
-}
-.zelle-instruction {
-  max-width: 680px;
-  margin: 18px 0 0;
-  color: var(--muted);
-  font-size: .88rem;
-  line-height: 1.5;
-}
-.contributions-copy .section-ornament { justify-content: flex-start; }
-.contribution-heading {
-  margin: 24px 0 12px;
-  color: var(--burgundy);
-  font-family: var(--serif);
-  font-size: 1.35rem;
-}
-.contribution-rates {
-  display: grid;
-  max-width: 720px;
-  margin: 0;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
-.contribution-rate-card {
-  display: flex;
-  padding: 15px 17px;
-  flex-direction: column;
-  align-items: flex-start;
-  border: 1px solid rgba(189,133,41,.55);
-  background: rgba(255,255,255,.58);
-  color: inherit;
-  text-align: left;
-  text-decoration: none;
-  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
-}
-.contribution-rate-card:hover {
-  border-color: var(--gold);
-  box-shadow: 0 9px 22px rgba(62,27,15,.12);
-  transform: translateY(-2px);
-}
-.contribution-rate-card:focus-visible {
-  outline: 3px solid var(--burgundy);
-  outline-offset: 3px;
-  border-color: var(--gold);
-}
-.contribution-rate-label {
-  color: var(--green);
-  font-size: .73rem;
-  font-weight: 700;
-  letter-spacing: .035em;
-  line-height: 1.35;
-}
-.contribution-rate-amount {
-  margin-top: 5px;
-  color: var(--burgundy);
-  font-family: var(--serif);
-  font-size: 2rem;
-  font-weight: 700;
-  line-height: 1;
-}
-.contribution-rate-action {
-  margin-top: 10px;
-  color: var(--gold-dark);
-  font-size: .65rem;
-  font-weight: 700;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-}
-.contribution-guidance {
-  max-width: 680px;
-  margin: 10px 0 0;
-  color: var(--muted);
-  font-size: .78rem;
-  line-height: 1.5;
-}
-.zelle-email-block {
-  max-width: 720px;
-  margin: 14px 0 22px;
-  padding: 20px 22px;
-  border-left: 4px solid var(--gold);
-  background: var(--white);
-  box-shadow: 0 10px 30px rgba(62,27,15,.09);
-}
-.zelle-email-label {
-  display: block;
-  margin-bottom: 7px;
-  color: var(--green);
-  font-size: .67rem;
-  font-weight: 700;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-}
-.zelle-email-row { display: flex; align-items: center; gap: 15px; }
-.zelle-email-address {
-  min-width: 0;
-  color: var(--burgundy);
-  font-weight: 700;
-  overflow-wrap: anywhere;
-}
-.copy-email-button {
-  flex: 0 0 auto;
-  padding: 9px 13px;
-  border: 1px solid var(--burgundy);
-  border-radius: 4px;
-  background: transparent;
-  color: var(--burgundy);
-  font: 700 .68rem var(--sans);
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  cursor: pointer;
-}
-.copy-email-button:hover, .copy-email-button:focus-visible {
-  background: var(--burgundy);
-  color: var(--white);
-}
-.copy-status { display: block; min-height: 1.2em; margin-top: 5px; color: var(--green); font-size: .72rem; }
-.zelle-payment-help {
-  max-width: 720px;
-  margin: 0 0 22px;
-  padding: 15px 17px;
-  border: 1px solid rgba(189,133,41,.6);
-  border-left: 4px solid var(--burgundy);
-  border-radius: 4px;
-  background: var(--cream);
-  box-shadow: 0 8px 22px rgba(62,27,15,.08);
-  text-align: left;
-}
-.zelle-payment-help h4 {
-  margin: 0 0 7px;
-  color: var(--burgundy);
-  font-family: var(--serif);
-  font-size: 1.02rem;
-  font-weight: 700;
-  line-height: 1.2;
-}
-.zelle-payment-help p {
-  margin: 0;
-  color: var(--muted);
-  font-size: .78rem;
-  line-height: 1.55;
-}
-.zelle-payment-help ol {
-  margin: 0;
-  padding-left: 1.35rem;
-  color: var(--muted);
-  font-size: .78rem;
-  line-height: 1.55;
-}
-.zelle-payment-help li { padding-left: .15rem; }
-.zelle-payment-help li + li { margin-top: 4px; }
-.zelle-payment-email {
-  padding: .06em .25em;
-  border-radius: 2px;
-  background: rgba(227,189,104,.24);
-  box-decoration-break: clone;
-  color: var(--burgundy);
-  font-weight: 700;
-  overflow-wrap: anywhere;
-  -webkit-box-decoration-break: clone;
-}
-.zelle-payment-help .zelle-payment-warning {
-  margin-top: 10px;
-  padding-top: 8px;
-  border-top: 1px solid rgba(189,133,41,.4);
-}
-.zelle-payment-help .zelle-payment-warning strong { color: var(--burgundy); }
-.contribution-note {
-  max-width: 680px;
-  margin-bottom: 0;
-  padding-left: 17px;
-  border-left: 2px solid var(--green);
-  color: var(--green);
-  font-size: .84rem;
-}
-.transparency-note {
-  max-width: 680px;
-  margin: 15px 0 0;
-  color: var(--muted);
-  font-size: .72rem;
-  font-style: italic;
-  line-height: 1.55;
-}
-.qr-card {
-  width: min(100%, 355px);
+.feedback-card {
+  max-width: 850px;
   margin: 0 auto;
-  padding: 24px;
-  border: 1px solid var(--gold);
+  padding: 48px 52px;
+  border: 1px solid rgba(189,133,41,.58);
   background: var(--white);
   box-shadow: var(--shadow);
   text-align: center;
 }
-.qr-card figcaption {
-  margin-bottom: 18px;
-  color: var(--burgundy);
-  font-family: var(--serif);
-  font-size: 1.35rem;
-  font-weight: 700;
-  line-height: 1.15;
+.feedback-card h2 { margin-bottom: 18px; }
+.feedback-card .section-ornament { justify-content: center; }
+.feedback-copy {
+  max-width: 650px;
+  margin: 22px auto 26px;
+  color: var(--muted);
 }
-.qr-card img { display: block; width: 100%; height: auto; }
+.feedback-button { margin: 0 auto; }
+.feedback-button small {
+  padding: 3px 6px;
+  border: 1px solid rgba(255,255,255,.58);
+  border-radius: 3px;
+  font-size: .52rem;
+  letter-spacing: .1em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+.feedback-availability {
+  margin: 13px 0 0;
+  color: var(--green);
+  font-size: .76rem;
+  font-weight: 600;
+}
 .contact-section { padding: 100px 0; background: var(--green); color: var(--white); }
 .contact-section h2 { color: var(--white); }
 .contact-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 80px; }
@@ -1074,17 +902,13 @@ footer p { margin: 0; }
     width: 224px;
     margin: 28px auto 0;
   }
-  .welcome-inner, .purpose-layout, .reunion-layout, .contributions-layout, .contact-layout { grid-template-columns: 1fr; gap: 50px; }
-  .welcome-inner > *, .purpose-layout > *, .reunion-layout > *, .contributions-layout > *, .contact-layout > * { min-width: 0; }
+  .welcome-inner, .purpose-layout, .reunion-layout, .contact-layout { grid-template-columns: 1fr; gap: 50px; }
+  .welcome-inner > *, .purpose-layout > *, .reunion-layout > *, .contact-layout > * { min-width: 0; }
   .event-card { width: min(100%, 520px); margin-inline: auto; }
   .legacy-copy { text-align: center; }
   .legacy-copy h2, .legacy-copy > p:not(.eyebrow) { margin-right: auto; margin-left: auto; }
   .legacy-copy .section-ornament { justify-content: center; }
   .legacy-portrait { width: min(680px, 100%); margin: 0 auto; }
-  .contributions-layout { gap: 38px; }
-  .contributions-copy { text-align: center; }
-  .contributions-copy .section-ornament { justify-content: center; }
-  .zelle-instruction, .contribution-guidance, .contribution-note, .transparency-note { margin-right: auto; margin-left: auto; }
   .welcome-inner { width: min(740px, calc(100% - 40px)); }
   .generation-card { width: calc((100% - 56px) / 5); }
 }
@@ -1135,11 +959,9 @@ footer p { margin: 0; }
   .legacy-copy > p:nth-of-type(2) { font-size: 1.15rem; }
   .legacy-portrait { padding: 7px; }
   blockquote { margin-top: 22px; line-height: 1.4; }
-  .reunion-section, .gallery-section, .contact-section { padding: 62px 0; }
-  .contributions-section { padding: 48px 0; }
+  .reunion-section, .gallery-section, .feedback-section, .contact-section { padding: 62px 0; }
   .section-shell { width: calc(100% - 36px); }
   .reunion-layout, .contact-layout { gap: 36px; }
-  .contributions-layout { gap: 28px; }
   .event-card-image { min-height: 170px; }
   .event-card-panel { padding: 27px 18px 29px; }
   .event-card-panel time { font-size: clamp(2rem, 11vw, 2.7rem); }
@@ -1161,14 +983,8 @@ footer p { margin: 0; }
   .memorial-legend { gap: 8px; font-size: 1.18rem; }
   .memorial-legend-heart { font-size: 1.55rem; }
   .memorial-portrait { padding: 14px 9px; }
-  .zelle-email-block { margin: 18px 0; padding: 17px 15px; }
-  .contribution-rates { grid-template-columns: 1fr; }
-  .zelle-email-row { align-items: stretch; flex-direction: column; }
-  .zelle-email-address { font-size: .82rem; line-height: 1.45; }
-  .copy-email-button { min-height: 44px; align-self: center; padding-inline: 18px; }
-  .contribution-note { padding-left: 12px; text-align: left; }
-  .qr-card { width: min(100%, 285px); padding: 17px; }
-  .qr-card figcaption { margin-bottom: 14px; font-size: 1.2rem; }
+  .feedback-card { padding: 30px 18px; }
+  .feedback-copy { margin: 18px auto 22px; }
   .contact-method { gap: 14px; padding: 20px 18px; }
   .contact-method > span { flex: 0 0 auto; font-size: 1.6rem; }
   .contact-method > div { min-width: 0; }
